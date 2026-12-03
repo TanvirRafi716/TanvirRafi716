@@ -14,12 +14,15 @@
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nextjs,vite,tailwind,django,postgres,mysql,sqlite,git,vercel&theme=dark&perline=14" alt="Tech Stack" />
+  <img height="48" src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,sass,react,nextjs,vite,tailwind,figma&theme=dark&perline=12" alt="Languages & Frontend" />
+</p>
+<p align="left">
+  <img height="48" src="https://skillicons.dev/icons?i=django,nodejs,postgres,mysql,sqlite,docker,git,github,vercel,linux,postman&theme=dark&perline=11" alt="Backend, DevOps & Tools" />&nbsp;<img height="48" src="./assets/icons/powerbi.svg" alt="Power BI" title="Power BI" />
 </p>
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, SCSS
-- **Backend & Databases:** Python, Django, PostgreSQL, MySQL, SQLite, Neon, C++
-- **Data & Cloud:** SQL, Power BI, Excel, Git, Vercel, Cloudinary
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, HTML, CSS, SCSS, Figma
+- **Backend & Databases:** Python, Django, Node.js, C++, PostgreSQL, MySQL, SQLite, Neon
+- **Data, DevOps & Tools:** Power BI, SQL, Excel, Docker, Git, GitHub, Vercel, Linux, Postman, Cloudinary
 
 ---
 
